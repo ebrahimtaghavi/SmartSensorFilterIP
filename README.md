@@ -78,6 +78,3 @@ Possible extensions:
 
 This project is open-source.  
 (You can add a separate `LICENSE` file, e.g. MIT License.)
-
-
-همین رو فعلاً بذار، بعد که فایل‌های واقعی رو آپلود کردی، بخش‌های `Files and Directory Structure` و `Simulation & Usage` رو می‌تونیم دقیق‌تر و مطابق اسم‌فایل‌هات تنظیم کنیم. هر وقت خواستی بگه تا ورژن فارسی‌تر یا مختصرترش رو هم برات بنویسم.
