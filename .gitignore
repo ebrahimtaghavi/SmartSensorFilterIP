@@ -1,0 +1,32 @@
+— ModelSim temporary & output files —
+*.wlf # waveform database
+
+*.wdb # waveform database (alternative)
+
+*.vcd # value change dump
+
+*.vcd.gz # compressed VCD
+
+*.log # transcript log
+
+*.jou # journal file
+
+*.rpt # report files
+
+*.history # history files
+
+transcript # transcript folder (if exists)
+
+work/ # work library directory
+
+— Simulation & tool files —
+modelsim.ini # tool config
+
+*.o # object files
+
+*.obj # object files
+
+— OS generated —
+.DS_Store
+
+Thumbs.db
